@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Football Numbering System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #2c5530;
+            margin-bottom: 30px;
+        }
+        .offensive-line {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 40px 0;
+            gap: 5px;
+        }
+        .lineman {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: white;
+            font-size: 14px;
+            border: 3px solid #333;
+        }
+        .end { background: #4169e1; }
+        .receiver { background: #9932cc; }
+        .tackle { background: #ff6347; }
+        .guard { background: #32cd32; color: black; }
+        .center { background: #ffd700; color: black; }
+        
+        .hole {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 18px;
+            border: 2px solid #333;
+        }
+        .odd-hole { 
+            background: #ffcccb; 
+            color: #8b0000;
+        }
+        .even-hole { 
+            background: #add8e6; 
+            color: #000080;
+        }
+        
+        .explanation {
+            background: #e8f4f8;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        .rule-box {
+            background: #fff3cd;
+            border: 2px solid #ffeaa7;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+            text-align: center;
+        }
+        .position-labels {
+            display: flex;
+            justify-content: center;
+            margin: 10px 0;
+            gap: 44px;
+            font-size: 12px;
+            font-weight: bold;
+            color: #666;
+        }
+        .legend {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin: 20px 0;
+        }
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .legend-circle {
+            width: 25px;
+            height: 25px;
+            border-radius: 50%;
+            border: 2px solid #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>American Football Hole Numbering System</h1>
+        
+        <div class="position-labels">
+            <span>X</span>
+            <span>LT</span>
+            <span>LG</span>
+            <span>C</span>
+            <span>RG</span>
+            <span>RT</span>
+            <span>Y</span>
+        </div>
+        
+        <div class="offensive-line">
+            <div class="hole odd-hole">9</div>
+            <div class="hole odd-hole">7</div>
+            <div class="lineman receiver">X</div>
+            <div class="hole odd-hole">5</div>
+            <div class="lineman tackle">LT</div>
+            <div class="hole odd-hole">3</div>
+            <div class="lineman guard">LG</div>
+            <div class="hole odd-hole">1</div>
+            <div class="lineman center">C</div>
+            <div class="hole even-hole">0</div>
+            <div class="lineman guard">RG</div>
+            <div class="hole even-hole">2</div>
+            <div class="lineman tackle">RT</div>
+            <div class="hole even-hole">4</div>
+            <div class="lineman end">Y</div>
+            <div class="hole even-hole">6</div>
+            <div class="hole even-hole">8</div>
+        </div>
+        
+        <div class="legend">
+            <div class="legend-item">
+                <div class="legend-circle odd-hole"></div>
+                <span>Odd Holes = Left Side</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-circle even-hole"></div>
+                <span>Even Holes = Right Side</span>
+            </div>
+        </div>
+        
+        <div class="rule-box">
+            <h4>Simple Rule:</h4>
+            <p><strong>ODD NUMBERS = LEFT • EVEN NUMBERS = RIGHT</strong></p>
+            <p>Higher numbers = further outside</p>
+        </div>
+        
+        <div class="explanation">
+            <h3>How to Read It:</h3>
+            <ul>
+                <li><strong>0/1:</strong> Between center and guards (up the middle)</li>
+                <li><strong>2/3:</strong> Between guards and tackles</li>
+                <li><strong>4/5:</strong> Between tackles and ends</li>
+                <li><strong>6/7:</strong> Between ends and outside (off-tackle)</li>
+                <li><strong>8/9:</strong> Outside the ends (sweep/pitch)</li>
+            </ul>
+            <p><strong>Example:</strong> "34 Dive" = Running back runs through the 3-hole (between left guard and left tackle)</p>
+        </div>
+    </div>
+</body>
+</html>
